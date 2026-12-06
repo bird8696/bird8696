@@ -25,28 +25,32 @@
 
 ---
 
-```bash
+```yaml
 $ whoami
-┌─────────────────────────────────────────────────────────────┐
-│  NAME     : Kim TaeHyun (김태현)                             │
-│  ROLE     : SOC Analyst · 보안관제                           │
-│  TEAM     : 관제 사업팀                                       │
-│  FOCUS    : Event Triage · Detection Rule · Packet Analysis │
-│  STACK    : Python · Wireshark · Linux · AWS · Claude API   │
-│  NEXT     : Incident Response / DFIR                        │
-└─────────────────────────────────────────────────────────────┘
+
+analyst:
+  name   : Kim TaeHyun · 김태현
+  role   : SOC Analyst · 보안관제
+  team   : 관제 사업팀
+  focus  : [ Event Triage, Detection Rule, Packet Analysis ]
+  stack  : [ Python, Wireshark, Linux, AWS, Claude API ]
+  next   : Incident Response / DFIR
 ```
 
 ---
 
 ## `[01]` SOC WORKFLOW — What I Do
 
-```
-  ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐
-  │ MONITOR  │ ─▶ │  TRIAGE  │ ─▶ │ ANALYZE  │ ─▶ │  DETECT  │ ─▶ │  REPORT  │
-  └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘
-   SIEM · TMS      오탐/정탐 판별    패킷·로그·       탐지 정책·       관제 보고서
-   IPS · DLP       이벤트 상관분석   악성코드 분석     룰 개발·튜닝     자동화
+```mermaid
+flowchart LR
+    A["🛰️ MONITOR<br/>SIEM · TMS · IPS · DLP"] --> B["🔎 TRIAGE<br/>오탐/정탐 판별"]
+    B --> C["🧪 ANALYZE<br/>패킷 · 로그 · 악성코드"]
+    C --> D["🛡️ DETECT<br/>탐지 룰 개발 · 튜닝"]
+    D --> E["📊 REPORT<br/>관제 보고서 자동화"]
+
+    classDef soc fill:#0a2540,stroke:#71C5E8,stroke-width:2px,color:#71C5E8;
+    class A,B,C,D,E soc;
+    linkStyle default stroke:#71C5E8,stroke-width:2px;
 ```
 
 | 영역 | 내용 |
@@ -190,7 +194,7 @@ GPT-4 · LangChain · Web Speech API · MediaPipe
 ```
 
 ![AWS](https://img.shields.io/badge/AWS_CLF--C02-CERTIFIED-71C5E8?style=flat-square&logo=amazonaws&logoColor=0d1117)
-![정보처리기사](https://img.shields.io/badge/%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%82%AC-%ED%95%84%EA%B8%B0_%ED%95%A9%EA%B2%A9-0a2540?style=flat-square&logo=readdotcv&logoColor=71C5E8)
+![정보처리기사](https://img.shields.io/badge/%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%82%AC-CERTIFIED-71C5E8?style=flat-square&logo=readdotcv&logoColor=71C5E8)
 ![리눅스마스터](https://img.shields.io/badge/%EB%A6%AC%EB%88%85%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%84%B0_2%EA%B8%89-%ED%95%84%EA%B8%B0_%ED%95%A9%EA%B2%A9-0a2540?style=flat-square&logo=linux&logoColor=71C5E8)
 
 <details>
@@ -220,13 +224,12 @@ GPT-4 · LangChain · Web Speech API · MediaPipe
 
 ## `[05]` NEXT OBJECTIVE
 
-```
-[ TRAINING QUEUE ]
- ▸ Incident Response  — 침해사고 분석 및 대응 절차
- ▸ Digital Forensics  — 윈도우/리눅스 아티팩트 분석
- ▸ Detection Eng.     — 탐지 룰 고도화 · 오탐 튜닝
- ▸ Threat Hunting     — MITRE ATT&CK 기반 위협 헌팅
-```
+| QUEUE | TARGET | 내용 |
+|:---:|------|------|
+| `01` | **Incident Response** | 침해사고 분석 및 대응 절차 |
+| `02` | **Digital Forensics** | 윈도우/리눅스 아티팩트 분석 |
+| `03` | **Detection Engineering** | 탐지 룰 고도화 · 오탐 튜닝 |
+| `04` | **Threat Hunting** | MITRE ATT&CK 기반 위협 헌팅 |
 
 ---
 
