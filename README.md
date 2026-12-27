@@ -233,11 +233,6 @@ GPT-4 · LangChain · Web Speech API · MediaPipe
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bird8696&show_icons=true&hide_border=true&bg_color=0d1117&title_color=71C5E8&icon_color=71C5E8&text_color=c9d1d9&ring_color=71C5E8" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bird8696&layout=compact&hide_border=true&bg_color=0d1117&title_color=71C5E8&text_color=c9d1d9" width="38%" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=bird8696&theme=dark&background=0d1117&ring=71C5E8&fire=71C5E8&currStreakNum=71C5E8&sideNums=71C5E8&currStreakLabel=71C5E8&sideLabels=c9d1d9&dates=8b949e&border=0a2540" width="49%" />
 
 </div>
